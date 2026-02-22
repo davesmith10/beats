@@ -1,0 +1,22 @@
+
+In the top level folder we have just completed compilation of a working essentia binary dll (essentia.dll). 
+
+BEATS is a commandline tool that we have crearted. The initial purpose of the tool was to emit a yaml file that
+encapsulates the beat data from RhythmExtractor2013. It does that admirably.
+
+I want to now add additional musical information to build out the audio data so that it is easier to identify
+musical structures within the beat context. 
+        
+We will attempt to use the sBic algorithm:
+
+https://essentia.upf.edu/reference/streaming_SBic.html
+
+local source code for reference: 
+
+C:\Users\daves\OneDrive\Desktop\ESSENTIA\essentia-windows\src\algorithms\highlevel\sbic.h
+C:\Users\daves\OneDrive\Desktop\ESSENTIA\essentia-windows\src\algorithms\highlevel\sbic.cpp
+
+We will add this musical information extractor into the beats tool. Because I don't actually know what the sBic algorthm produces, we will do some experimentation
+and first just dump the output to a file called sbic.out as text. We will incrementally improve this.
+
+

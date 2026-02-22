@@ -1,0 +1,10 @@
+
+In this top level folder we have just completed compilation of a working essentia binary dll (essentia.dll). 
+
+Beats is a command line tool that we have made incremental and exploratory progress with. We have previously 
+implemented beat detection using the RhythmExtractor2013, and the SBic algorithm, which identifies high level
+changes within a music track.
+
+We will now try to implement
+        
+        
